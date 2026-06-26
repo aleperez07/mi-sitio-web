@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Pagina de programación para prácticas - Desarrollo Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Alejandro Javier Perez Melian</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2 id="titulo">Este es mi proyecto para aprender a programar y ganar plata con esto</h2>
+        <p>Este es mi primer intento de crear una página web.</p>
+        <button id="boton">despues contactame si te interesa</button>
+    </section>
+
+    <section class="servicios">
+        <h2>¿Qué ofrezco?</h2>
+        <div class="tarjetas">
+            <div class="tarjeta">
+                <h3>Landing Pages</h3>
+                <p>Páginas simples y efectivas para presentar tu negocio o producto.</p>
+            </div>
+            <div class="tarjeta">
+                <h3>Tiendas Online</h3>
+                <p>Personalización y mejoras para tu tienda en Shopify o WooCommerce.</p>
+            </div>
+            <div class="tarjeta">
+                <h3>Automatizaciones</h3>
+                <p>Ahorrá tiempo automatizando tareas repetitivas de tu negocio.</p>
+            </div>
+            <div class="tarjeta">
+                <h3>Clases personalizadas</h3>
+                <p>Clases con profesionales certificados en su área de especialización.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contacto">
+        <h2>Contactame</h2>
+        <div class="formulario">
+            <input type="text" id="nombre" placeholder="Tu nombre">
+            <input type="email" id="email" placeholder="Tu email">
+            <textarea id="mensaje" placeholder="Tu mensaje"></textarea>
+            <textarea id="telefono" placeholder="Tu numero de telefono"></textarea>
+            <button id="enviar">Enviar mensaje</button>
+            <p id="respuesta"></p>
+        </div>
+    </section>
+
+    <section class="productos">
+        <h2>Mis productos</h2>
+        <div class="tarjetas" id="lista-productos"></div>
+    </section>
+
+    <section class="dolar">
+        <h2>Precio del Dólar</h2>
+        <button id="btn-dolar">Ver cotización</button>
+        <div id="resultado-dolar"></div>
+    </section>
+
+    <section class="clima">
+        <h2>Clima en tiempo real</h2>
+        <div class="clima-buscador">
+            <input type="text" id="ciudad" placeholder="Escribí una ciudad...">
+            <button id="btn-clima">Buscar</button>
+        </div>
+        <div id="resultado-clima"></div>
+    </section>
+
+    <section class="tareas">
+        <h2>Mi lista de tareas</h2>
+        <div class="tareas-form">
+            <input type="text" id="nueva-tarea" placeholder="Escribí una tarea...">
+            <button id="btn-agregar">Agregar</button>
+        </div>
+        <ul id="lista-tareas"></ul>
+    </section>
+
+    <footer>
+        <p>© 2026 Alejandro Javier Perez Melian. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
